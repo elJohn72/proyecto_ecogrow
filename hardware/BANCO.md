@@ -91,7 +91,7 @@ Estado: PENDIENTE.
 
 ### 5. TDS
 
-Componentes: NPN 2N3904, PNP 2N3906, 1 kΩ, 10 kΩ, módulo TDS identificado. Sin el NPN no se alimenta.
+Componentes: NPN 2N3904, PNP 2N3906, dos de 1 kΩ (base del NPN y base del PNP), 10 kΩ, módulo TDS identificado. Sin el NPN no se alimenta.
 
 Con la fuente de lógica encendida y sin orden de lectura, el VCC del TDS está a 0 V. `ECOGROW:DIAG` lo pulsa un momento. Medir la salida analógica: ≤ 3,30 V. Calibrar con la solución que indique ese módulo y `ECOGROW:CAL_TDS`. La compensación usa la temperatura solo si el DS18B20 está en `ok`.
 

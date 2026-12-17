@@ -92,11 +92,11 @@ Circuito que respeta ese alto:
 ```text
 GPIO 18 ---- 1 kΩ ---- base del NPN 2N3904
 emisor del NPN -------------- GND
-colector del NPN ----+---- base del PNP 2N3906
-                      |
-                    10 kΩ
-                      |
-                     +5 V y emisor del PNP
+colector del NPN ---- 1 kΩ ----+---- base del PNP 2N3906
+                               |
+                             10 kΩ
+                               |
+                              +5 V y emisor del PNP
 
 colector del PNP ---- VCC del módulo TDS
 GND del módulo ------ GND
@@ -104,6 +104,8 @@ salida analógica ---- GPIO 34, solo si antes mide ≤ 3,30 V
 ```
 
 GPIO 18 en bajo, o la placa recién arrancada: el NPN está cortado, la base del PNP queda a 5 V y el TDS no tiene alimentación. GPIO 18 en alto: el TDS se alimenta el tiempo de la lectura.
+
+La resistencia de 1 kΩ entre el colector del NPN y la base del PNP limita la corriente de base del PNP. Sin ella, esa corriente solo la frena el NPN y puede dañar los dos transistores.
 
 Sin el NPN, no se arma esta etapa.
 
